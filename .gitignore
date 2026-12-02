@@ -1,6 +1,16 @@
+# Public tree of a paper release. The release tool writes this file; edit the template, not the copy.
 __pycache__/
-out/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+*.swp
+*~
+.lake/
+build/
 *.aux
-*.out.tex
+*.log
+*.out
 *.toc
-*.tex

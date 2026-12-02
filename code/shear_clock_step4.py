@@ -1,4 +1,4 @@
-"""Step 4 of the shear-clock line (referee round 1): numbers behind the revised note.
+"""Step 4 of the shear-clock line (numbers behind the revised note).
  A. Elementary affine-parameter bound  L_el = 2 sqrt(tau ln(1/eps)/(1-eps))  versus D_max, the constant-speed
     geodesic bound, and the Hoelder bound from (D.52a) of arXiv 2611.34924 (v1) at its best t in (0,1].
  B. Small-excess law: delta = F - (1-eps) against the parametric form and the leading form D^2/(4 ln(1/(eps D^2))).
