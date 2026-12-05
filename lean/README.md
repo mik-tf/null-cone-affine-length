@@ -36,4 +36,4 @@ numerics, Lemma 2, Proposition 2, Theorem 3 and Sections 5 to 6.
 
 `wip/Existence.lean` (existence of `(alpha, beta)` by the intermediate value theorem) and `wip/Theorem1.lean` (the core
 lemma restated in `(alpha, beta)`, contains `sorry`) are drafts. They do not compile yet and are outside the lake
-libraries. Next step is in `../STATE.md`.
+libraries.

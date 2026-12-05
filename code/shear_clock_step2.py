@@ -1,7 +1,7 @@
 """Step 2 of the shear-clock line: the sharp 1D problem behind Section 5.1 of arXiv 2611.34924.
 Problem (t = ln(v/eps) in [0, Lam], Lam = ln(1/eps), X = Xi, a = hyperbolic speed, X' = a^2/4):
    minimise  u*/rho_S = eps * int_0^Lam e^{t+X(t)} dt   subject to  int_0^Lam a dt = D.
-Closed form (parametric in alpha in (0,1), beta > 0), see shear-clock-step2.md:
+Closed form (parametric in alpha in (0,1), beta > 0):
    Lam = (beta ln(1/(1-alpha)) - alpha ln(1+beta)) / (alpha+beta)
    D   = 2 sqrt(alpha beta)/(alpha+beta) * ln((1+beta)/(1-alpha))
    u_min/rho_S = eps * alpha beta / ((1-alpha)(1+beta))

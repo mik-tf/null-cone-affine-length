@@ -1,4 +1,4 @@
-"""Kill check for N1 (new-angles-2611.md): shear term Xi of arXiv 2611.34924
+"""Kill check: shear term Xi of arXiv 2611.34924
 (eq 3.26c) as hyperbolic-plane energy, and the Cauchy-Schwarz clock bound.
 Paper conventions: Xi_y(v) = (1/8) int_eps^v s (d_s qb)^AB (d_s qb)_AB ds,
 indices raised with qb (unimodular), so (dqb)^AB (dqb)_AB = tr((qb^-1 qb')^2).

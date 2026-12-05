@@ -2,7 +2,7 @@
 title: "Affine length bounds the conformal excursion on a null cone: a sharp focusing inequality"
 description: "A bundle of light rays that keeps expanding can twist the shape of its cross-sections only a bounded amount for a given affine length. We give the exact bound, prove that it is sharp, and describe the extremal profile, which no admissible generator attains."
 author: "Michaël Perreault"
-date: "2026-12-02"
+date: "2026-12-05"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -14,13 +14,13 @@ header_title: "Affine length bounds the conformal excursion"
 
 *Corresponding author: Michaël Perreault, independent researcher, ORCID 0009-0003-0017-7658.*
 
-**Abstract.** A bundle of light rays that keeps expanding can twist the shape of its cross-sections only a bounded amount for a given affine length, and we give the exact bound. Precisely, on a vacuum null cone, let a generator stay expanding from $\varepsilon\rho_S$ to $\rho_S$ (the area density is $\rho^2$), within normalised affine length, or clock, $\tau\rho_S$. Then its conformal 2-metric, a curve in the hyperbolic plane, moves a hyperbolic distance less than an explicit $D_{\max}(\tau,\varepsilon)$, and this constant is sharp: it is a supremum that is not attained. It depends on the cap: for fixed $\tau>1$ it grows without bound as $\varepsilon\to0$. The affine length is $\rho_S\int e^{\Xi}dv$, where $\Xi$ (the clock exponent) is a quarter of the curve's energy, as in Chandrasekaran ([arXiv:2611.34924](https://arxiv.org/abs/2611.34924)), whose Appendix D has a non-sharp bound of the same kind. New here, all proved: the closed form of the sharp constant and its unique extremal profile (speed inversely proportional to the remaining affine length), which is not admissible since its clock exponent is infinite at the cut, the small-excess law, a whole-cut inequality between the mean affine length and the area-weighted mean excursion, a proof that the logarithmic growth of Chandrasekaran's patch bound is necessary, the extension to dimension $n+2$ (factor $(n/2)^{1/2}$) and to matter, and a gap, with an explicit family, in the one-loop check of its Appendix D.3, not in its finiteness argument, which a later comment disputes. Proved too, in Section 6.2, with $\Lambda=\ln(1/\varepsilon)$: the matching large-clock law with explicit two-sided bounds, valid from $\tau=e^3/\varepsilon$, $D_{\max}^2=4\Lambda(\ln\tau+\ln\ln\tau+1-\ln\Lambda)+O(\ln\ln\tau/\ln\tau)$, and its inverse, the needle limit, at fixed $\varepsilon$, $F_\varepsilon(d)=\frac{4\Lambda^2}{e\,d^2}e^{d^2/(4\Lambda)}\bigl(1+O(d^{-2})\bigr)$, so that, relative to the cap's shape, a cross-section reachable within clock $\tau$ is at most as thin as $\exp(-2\sqrt{\Lambda\ln\tau})$ to leading order in the exponent; and that the ratio of the bound (D.52b) to the sharp patch bound (Section 6.1: the sharp bound on the total squared excursion over a patch with a given clock budget) tends to $e(1-\varepsilon)/(\varepsilon\Lambda)$ as $A^*/A_P\to\infty$ ($A^*/A_P$ is the clock budget per unit patch area, up to the factor $1-\varepsilon$). Computed only, and labelled so in the text: the finite-range values of that ratio, about $9$, $54$ and $370$ at $\varepsilon=0.1$, $0.01$, $0.001$ (for $A^*/A_P$ between $10^3$ and $10^{12}$), against limits $10.6$, $58.4$, $393$. At $\varepsilon=10^{-3}$ the sharp bound improves the elementary Raychaudhuri bound (Section 5) by $27$ percent at $\tau=2$ and by a factor $4$ at $\tau=100$ (computed from the closed form). Version 1.1.3 corrects five statements of version 1.1.2; see the Version history.
+**Abstract.** A bundle of light rays that keeps expanding can twist the shape of its cross-sections only a bounded amount for a given affine length, and we give the exact bound. Precisely, on a vacuum null cone, let a generator stay expanding from $\varepsilon\rho_S$ to $\rho_S$ (the area density is $\rho^2$), within normalised affine length $\tau\rho_S$ (we call $\tau$ the clock). Then its conformal 2-metric, a curve in the hyperbolic plane, moves a hyperbolic distance less than an explicit $D_{\max}(\tau,\varepsilon)$, and this constant is sharp: it is a supremum that is not attained. It depends on the cap: for fixed $\tau>1$ it grows without bound as $\varepsilon\to0$. The affine length is $\rho_S\int e^{\Xi}dv$, where $\Xi$ (the clock exponent) is a quarter of the curve's energy, as in Chandrasekaran ([arXiv:2611.34924](https://arxiv.org/abs/2611.34924)), whose Appendix D has a non-sharp bound of the same kind. New here, all proved: the closed form of the sharp constant and its unique extremal profile (speed inversely proportional to the remaining affine length), which is not admissible since its clock exponent is infinite at the cut, the small-excess law, a whole-cut inequality between the mean affine length and the area-weighted mean excursion, a proof that the logarithmic growth of Chandrasekaran's patch bound is necessary, the extension to dimension $n+2$ (factor $(n/2)^{1/2}$) and to matter, and a gap, with an explicit family, in the one-loop check of its Appendix D.3, not in its finiteness argument, which a later comment disputes. Proved too, in Section 6.2, with $\Lambda=\ln(1/\varepsilon)$: the matching large-clock law with explicit two-sided bounds, valid from $\tau=e^3/\varepsilon$, $D_{\max}^2=4\Lambda(\ln\tau+\ln\ln\tau+1-\ln\Lambda)+O(\ln\ln\tau/\ln\tau)$, and its inverse, the needle limit, at fixed $\varepsilon$, $F_\varepsilon(d)=\frac{4\Lambda^2}{e\,d^2}e^{d^2/(4\Lambda)}\bigl(1+O(d^{-2})\bigr)$, so that, relative to the cap's shape, a cross-section reachable within clock $\tau$ is at most as thin as $\exp(-2\sqrt{\Lambda\ln\tau})$ to leading order in the exponent; and that the ratio of the bound (D.52b) to the sharp patch bound (Section 6.1: the sharp bound on the total squared excursion over a patch with a given clock budget) tends to $e(1-\varepsilon)/(\varepsilon\Lambda)$ as $A^*/A_P\to\infty$ ($A^*/A_P$ is the clock budget per unit patch area, up to the factor $1-\varepsilon$). Computed only, and labelled so in the text: the finite-range values of that ratio, about $9$, $54$ and $370$ at $\varepsilon=0.1$, $0.01$, $0.001$ (for $A^*/A_P$ between $10^3$ and $10^{12}$), against limits $10.6$, $58.4$, $393$. At $\varepsilon=10^{-3}$ the sharp bound improves the elementary Raychaudhuri bound (Section 5) by $27$ percent at $\tau=2$ and by a factor $4$ at $\tau=100$ (computed from the closed form). Version 1.1.4 corrects one statement of version 1.1.3; see the Version history.
 
 **Keywords.** null cone; Raychaudhuri equation; focusing; hyperbolic plane; affine parameter; characteristic initial data.
 
 **MSC 2020.** 83C05, 83C30, 53C22, 49K15.
 
-# Introduction {#p8.intro}
+# Introduction {#sec.intro}
 
 Free data for vacuum general relativity on a null cone consist of a conformal 2-metric $\bar q_{AB}$ (unimodular, positive) on each generator, as a function of an area parameter, together with an area density on one cut [Sachs62, Rei12, Rei07]. At each generator the matrix $\bar q$ lies in $SL(2,\mathbb R)/SO(2)$, the hyperbolic plane $\mathbb H^2$ of curvature $-1$. So the conformal metric along a generator is a curve $\gamma$ in $\mathbb H^2$, and its net change between two cuts is a hyperbolic distance $d$, which we call the *conformal excursion*. Its linearisation at null infinity is the linear shear memory [BT87]; we do not call $d$ memory, since the nonlinear memory of [Chr91] is a different effect.
 
@@ -32,7 +32,7 @@ By Theorem 1, a generator that expands from $\varepsilon\rho_S$ to $\rho_S$ whil
 
 Section 2 re-derives [Cha26, (3.26)] in classical terms. Section 3 proves Theorem 1, Section 4 the whole-cut theorem, Section 5 compares with other bounds, Section 6 gives the consequences, Section 7 the checks and related work.
 
-# Setup and the clock identity {#p8.setup}
+# Setup and the clock identity {#sec.setup}
 
 *Hypotheses, used throughout.* Vacuum; smooth characteristic data on a cone; every generator expanding from cap to cut, $\theta>0$ (the expansion, defined below; so the area can serve as parameter); the cap is defined generator by generator by $\rho=\varepsilon\rho_S(y)$ ($y$ labels the generator) as in [Cha26, (3.18)]; the affine parameter $u$ is normalised by $p_\varepsilon:=\partial_u\rho|_{\rm cap}=1$ (the clock of [Cha26, (3.27)] is $p_\varepsilon\Delta u$, which is invariant under rescaling of $u$ and equals $\Delta u$ in this normalisation); the reference area form $\epsilon_0$ has total $\int\epsilon_0=4\pi$. The cap is a regulator inherited from [Cha26]. 
 
@@ -66,7 +66,7 @@ $$
 $$
 The clock depends on the curve only through its speed $a(t)$; the hyperbolic length $\ell=\int_0^\Lambda a\,dt$ bounds the excursion, $d=d(\gamma(0),\gamma(\Lambda))\le\ell$. Always $\tau\ge1-\varepsilon$, with equality iff $a\equiv0$.
 
-# The per-generator theorem {#p8.gen}
+# The per-generator theorem {#sec.gen}
 
 For $\ell\ge0$ let $F_\varepsilon(\ell)=\inf\{\tau(a):\ a\ge0,\ a\in L^2,\ \int_0^\Lambda a\,dt=\ell\}$ ($F_\varepsilon(0)=1-\varepsilon$; the infimum is not attained among smooth profiles) and $D_{\max}(\tau,\varepsilon)=\sup\{\int a\,dt:\ \tau(a)=\tau\}$, the inverse of $F_\varepsilon$ (Lemma 2).
 
@@ -116,7 +116,7 @@ and $B=\ln\frac1{\varepsilon \ell^2}+2\ln B+\ln(4(1-\varepsilon))+o(1)$. In part
 
 Numerically $\delta$ matches the parametric form to $1.0000$ ($\varepsilon=10^{-1}$ to $10^{-12}$, $\beta$ up to $10^{10}$); the leading form $\ell^2/(4\ln(1/(\varepsilon \ell^2)))$ is approached only logarithmically (ratio $0.42$ to $0.80$ in that range), so the implicit form is the useful statement.
 
-# The whole-cut theorem {#p8.cut}
+# The whole-cut theorem {#sec.cut}
 
 On a cut $S$ with area density $\rho_S$ and area $A=\int_S\rho_S^2\epsilon_0$ let $d(y)=d(\bar q(\varepsilon,y),\bar q(1,y))$, by (2.2). Let $\langle d\rangle_A=\int\rho_S^2d\,\epsilon_0/A$ and $\bar u_*=\int u_*\rho_S\epsilon_0/\int\rho_S\epsilon_0$.
 
@@ -132,7 +132,7 @@ The per-generator problems decouple (no angular derivatives in the clock; free c
 
 **Classical corollary.** Since $F_\varepsilon(0)=1-\varepsilon$ and $F_\varepsilon$ is increasing, $\bar u_*\ge(1-\varepsilon)(A/4\pi)^{1/2}$ for all data: the classical statement behind footnote 8 and (5.21c) of [Cha26] (an operator inequality there, which we do not recover). Every classical solution with $\bar u_*\le L$ satisfies $A\,F_\varepsilon(\langle d\rangle_A)^2\le4\pi L^2$; at $\langle d\rangle_A=0$ this is the classical content of (5.21d).
 
-# Comparison with other bounds {#p8.comp}
+# Comparison with other bounds {#sec.comp}
 
 *Elementary bound.* Integrating (2.1) from cap to cut, $p_S-p_\varepsilon=-\tfrac14\int|\gamma_u|^2\rho\,du$, so $\int|\gamma_u|^2\rho\,du\le4p_\varepsilon=4$. By Cauchy-Schwarz, $\ell^2\le4\int du/\rho$. Since $\rho$ is concave in $u$ it lies above its chord from $\varepsilon\rho_S$ to $\rho_S$ over $\Delta u=\tau\rho_S$, so $\int du/\rho\le\tau\ln(1/\varepsilon)/(1-\varepsilon)$, and
 $$
@@ -161,11 +161,11 @@ Figure 1 is a graph with both axes on a logarithmic scale. The horizontal axis i
 
 At fixed endpoints the clock minimiser lies on the geodesic: rescaling the speed of a given curve by $d/\ell$ (so that it runs along the geodesic with the same parametrisation) lowers $\Xi$ and keeps the endpoint.
 
-# Consequences and extensions {#p8.ext}
+# Consequences and extensions {#sec.ext}
 
 This section collects five consequences of Theorem 1. Each is labelled *proved* or *computed*, and where a step rests on a numerical check this is said at the step.
 
-## A sharp patch bound {#p8.patch}
+## A sharp patch bound {#sec.patch}
 
 In the one-loop analysis of [Cha26, Appendix D.3] a clock budget on a patch $P$ of area $A_P$ is combined with the total-variation bound (D.52a) to bound $\int_PD^2\,dA$, where $D=\sqrt2\,\ell$ (D.51). Write the budget as in (D.50): $\int_P\tau_y\,dA\le(1-\varepsilon)A^*$. Let $\Phi(\tau)=D_{\max}(\tau,\varepsilon)^2$ for $\tau>1-\varepsilon$ and $\Phi(1-\varepsilon)=0$. It is increasing and $\Phi\le L_{\rm el}^2$, which is linear in $\tau$. Let $\hat\Phi$ be its least concave majorant on $[1-\varepsilon,\infty)$; it is finite, increasing and concave.
 
@@ -185,7 +185,7 @@ The proof does not use concavity of $\Phi$ itself. Numerically $\Phi$ is concave
 
 *Proved (upper half), Section 6.2.* For $\tau\ge e^3/\varepsilon$, $\Phi(\tau)>4\ln(1/\varepsilon)(\ln\tau+\ln\ln\tau+1-\ln\ln(1/\varepsilon))$ and $\Phi(\tau)\le$ the same plus an explicit $\psi_+(\ln\tau)$ (Proposition 5), so $\Phi(\tau)/(4\ln(1/\varepsilon)\ln\tau)\to1$, with relative error of order $\ln\ln\tau/\ln\tau$. The ratio of $\Phi$ to $4\ln(1/\varepsilon)\ln\tau$ is $1.26$, $1.18$, $1.12$, $1.08$ at $\tau=10^2,10^4,10^8,10^{16}$ ($\varepsilon=10^{-3}$ only, computed), decreasing slowly toward $1$, while the difference $\Phi-4\ln(1/\varepsilon)\ln\tau$ still grows (from $46$ to $77$ over that range) as the $\ln\ln\tau$ term of Proposition 5 takes over (the first two values lie below $\tau_0=e^3/\varepsilon$, where Proposition 5 does not apply). Under that law (Proposition 5), the prefactor of (D.52b) is the loose part: it comes from bounding the weight $1/v$ on $[\varepsilon,1]$ by $1/\varepsilon$, whereas the coefficient of the proved law is $\ln(1/\varepsilon)$. The ratio of the bound (D.52b) to the sharp bound tends to $e(1-\varepsilon)/(\varepsilon\ln(1/\varepsilon))$ as $A^*/A_P\to\infty$ (proved, Section 6.2, Lemma 7: the least concave majorant $\hat\Phi$ lies between $\Psi(\ln\tau)$ and $\Psi(\ln\tau)+C$; the limits are $10.6$, $58.4$ and $393$ at $\varepsilon=0.1$, $0.01$ and $0.001$). For $A^*/A_P$ between $10^3$ and $10^{12}$ the ratio is about $9$, $54$ and $370$ at those $\varepsilon$ (computed: ranges $9.1$ to $9.8$, $53$ to $55$, $369$ to $373$; outside that range it differs, for example $417$ at $A^*/A_P=10$, $\varepsilon=10^{-3}$), and it grows without bound as $\varepsilon\to0$. This is not a criticism of (D.52b), which was written for another purpose.
 
-## The large-clock law and the needle limit {#p8.needle}
+## The large-clock law and the needle limit {#sec.needle}
 
 Section 6.1 states the large-clock law $\Phi(\tau)\sim4\ln(1/\varepsilon)\ln\tau$ with its lower half proved. This subsection proves the upper half with explicit constants, gives the second term, and inverts the law into a statement about $F_\varepsilon$. Each statement is labelled *proved* or *computed*. The script `code/needle_limit.py` carries the numerical checks quoted below (parts F to J of its output).
 
@@ -340,7 +340,7 @@ For the limit put $\zeta=(1-\varepsilon)A^*/A_P\to\infty$, so $1+\ln(A^*/A_P)=\l
 
 **Prior work.** Searched for an asymptotic of the maximal conformal (shear) excursion along an expanding null generator, and for sharp large-affine-length bounds on the shear integral or the hyperbolic-plane excursion of null congruences. We searched arXiv and Crossref on 26 November 2026 for these terms. Result: none of the returned works states a sharp inequality between affine length and hyperbolic excursion, or a large-clock asymptotic of it. The nearest hits (read status given for each): [Wie25] (quantum geometry of the light cone, $SU(1,1)$ current algebra of the shear; Sections 2.2 and 4 read, the remainder unread; a different quantity); [Aga23] (kinematics of congruences in metric-affine geometry, generalised Raychaudhuri and Sachs equations; abstract read, full text not consulted; no bounds of this kind); [Pes18] (effective null Raychaudhuri equation with discreteness; abstract read, full text not consulted); [Her20] (asymptotic shear and conformal geometry of null infinity; title only, abstract not read). Chandrasekaran, arXiv:2611.34924, Appendix D, is the only antecedent these searches and the reading for Section 7 found, with a bound that is not sharp. Read status: [Wie25] Sections 2.2 and 4; every other source abstract only or title only; none in full. In the affine parameter, (2.1) is the equation $y''+qy=0$ with $q=\tfrac14|\gamma_u|_g^2\ge0$, and $\ell=2\int\sqrt q\,du$. Integrals of $\sqrt q$ are classical in the comparison and oscillation theory of this equation [Har64] (full text not consulted).
 
-## The clock does not bound the shear energy of Appendix D.3 {#p8.gap}
+## The clock does not bound the shear energy of Appendix D.3 {#sec.gap}
 
 In [Cha26, D.3] the one-loop argument bounds $\log d(s)$ after (D.46c) by a quantity $Q^*$, and the sentence following (D.46c) states $Q^*\lesssim_\varepsilon1+[\ell(D)/\rho_S-(1-\varepsilon)]^{1/3}$ for the expanding cone in flat spacetime. Here $\ell(D)$ is the clock cap of [Cha26], not the hyperbolic length $\ell$ of this paper. As we read it, $Q[h]$ of (D.40) contains the term $\tfrac18\int v^2|\partial_vh|^2dv$. The normalisation of $h$ in (D.40) against $\gamma$ is not fixed by the source and only changes constants. We observe that the clock alone does not control this term.
 
@@ -354,7 +354,7 @@ a shear energy with weight $s(1-s)$, which degenerates at the cut $s=1$ (proved)
 
 *What this does and does not say.* This is a gap in a sentence of a one-loop consistency check. It is not a counterexample to the finiteness argument of [Cha26, Section 5.2] (disputed in [Mog26]), which, as we read it, uses only the zero-shear area bound (5.21d) and not (D.51) to (D.54). A comment on [Cha26] by Mogni [Mog26, Sections 5 and 6, Appendix C] uses the same degeneration of the quadratic clock weight $v(1-v)$ at the cut against the weight $v^2$, for a different purpose (the rank of a vacuum-subtracted quadratic clock), and argues on separate grounds that Section 5.2 of [Cha26] does not establish finite dimensionality; we take no position on that, and the observation here does not depend on it. Nor do we claim that the sentence fails: the bound on $\log d(s)$ can still hold through the separately fixed incoming-expansion datum at the cap, which (D.38) names, and not through $\ell(D)$. At fixed radial resolution the family is excluded (the ratio of the shear term to the clock excess stays bounded by a constant times the number of radial modes), which matches the regulator of [Cha26]. We have not checked how the incoming-expansion datum enters the whole argument, and we may have misread the role of (D.46c). One more caveat: (D.40) is a second-order expression in a small perturbation. The family has small amplitude $e^{-K/8}$ (the hyperbolic length above), but its shear term $K/8$ and its clock exponent $\Xi\approx K/4$ are large, so we do not show that it lies inside the regime where (D.40) applies.
 
-## Higher dimensions {#p8.dim}
+## Higher dimensions {#sec.dim}
 
 In spacetime dimension $n+2$ let $r=(\det q)^{1/(2n)}$ (for $n=2$ this is $\rho$). With $\theta=n\,r'/r$ the Raychaudhuri equation $\theta'=-\theta^2/n-\sigma_{AB}\sigma^{AB}$ becomes $r''=-(\sigma_{AB}\sigma^{AB}/n)\,r$. On $SL(n,\mathbb R)/SO(n)$ with the metric $g=\tfrac12\operatorname{tr}(\bar q^{-1}d\bar q)^2$ one has $\sigma_{AB}\sigma^{AB}=\tfrac12|\gamma_u|_g^2$ exactly as for $n=2$, so $r''=-(|\gamma_u|_g^2/2n)\,r$ and the clock identity holds with $X'=a^2/(2n)$. The clock depends on the curve only through its speed $a$. With $a=(n/2)^{1/2}\tilde a$ the problem is the case $n=2$ in the variable $\tilde a$, so (proved)
 $$
@@ -362,7 +362,7 @@ $$
 $$
 The excursion is bounded by $\ell$ because $SL(n,\mathbb R)/SO(n)$ is a complete simply connected manifold of nonpositive curvature. The bound is sharp: run the extremal speed of Theorem 1, rescaled, along a unit-speed geodesic, which minimises distance in nonpositive curvature. Higher rank is invisible because only arc length enters. The whole-cut inequality and the patch bound follow the same lines with the factor $n/2$ and with the exponents of the area changed; we do not write them out.
 
-## Matter {#p8.matter}
+## Matter {#sec.matter}
 
 With a stress tensor, $r''=-\tfrac1n(\sigma_{AB}\sigma^{AB}+8\pi G\,T_{uu})\,r$. In the area parameter $v$ the clock exponent splits as $\Xi=\Xi_\gamma+\Xi_m$, with $\Xi_m(v)=\tfrac{8\pi G}{n}\int_\varepsilon^v sT_{ss}\,ds$ (units of $r_S$, $T_{ss}=T(\partial_s,\partial_s)$). Under the null energy condition $\Xi_m\ge0$ and is nondecreasing. Then $e^{\Xi_\gamma+\Xi_m}\ge e^{\Xi_\gamma}(1+\Xi_m)\ge e^{\Xi_\gamma}+\Xi_m$, and integrating (proved)
 $$
@@ -372,7 +372,7 @@ so $\ell\le D_{\max}(\tau-W,\varepsilon)$: the conformal excursion and the $(1-v
 
 We do not treat the full quantum problem. A bound of the form $\hat\tau-F_\varepsilon(\hat\ell)\ge-C\hbar$ for all states would need control of the ordering of $e^{\hat\Xi}$ against $\hat\rho_S$, and the extremal has $\Xi(1)=\infty$. In a one-mode quantization of a single generator [Per26b], the expectation-value form of the bound holds in the Weyl ordering, while the full operator inequality fails for one canonical pair: the vacuum is a counterexample, and the Fock-truncated inequality holds at small cutoff but fails at large cutoff. For two or more pairs it is not decided there.
 
-# Checks and related work {#p8.checks}
+# Checks and related work {#sec.checks}
 
 Seven scripts in `code/` reproduce Section 2, Theorem 1 (quadratures to $10^{-15}$), convexity of $F_\varepsilon$, Table 1, Proposition 2, the computed statements of Section 6 (including the checks of Proposition 5 and Corollary 6 in `needle_limit.py`) and Figure 1 (`code/REPRODUCE.md`). The sharpness statements (Theorems 1 and 3, Proposition 4) are over characteristic data with a free conformal curve per generator, smooth at the cone; we do not address existence of the vacuum development up to the cut, and the extremal has $\Xi(1)=\infty$ (stated above). An operator analogue of Theorem 3 is open; [Per26b] decides the per-generator operator inequality only for one canonical pair, where it fails.
 
@@ -380,19 +380,19 @@ Christodoulou [Chr08], Klainerman and Rodnianski [KR09] and An and Luk [AL14] us
 
 **Formal verification.** The core inequality of Theorem 1 (the pointwise bound, its integrated form $\ell(G)\le D_{\max}$ and its strict form for $G(0)>0$; in the Lean files `core_lemma`, `core_strong` and `core_strict`) is formally verified in Lean 4 with Mathlib, using only the standard axioms (`propext`, `Classical.choice`, `Quot.sound`). The files are in the directory `lean/` of the paper's code and data archive. The existence of $(\alpha,\beta)$ and the sharpness rest on the written proof; the reduction from the null cone to the one-dimensional problem and the numerics are not formalised. Files in `lean/wip/` are drafts, not built, and not part of the verified claim.
 
-# Code and data {#p8.code .unnumbered}
+# Code and data {#sec.code .unnumbered}
 
 The code and data are archived at https://github.com/mik-tf/null-cone-affine-length (DOI: 10.5281/zenodo.24572220). `code/REPRODUCE.md` explains how to reproduce each result.
 
-# Acknowledgements {#p8.ack .unnumbered}
+# Acknowledgements {#sec.ack .unnumbered}
 
 We are grateful to Jason Glowney, whose geometric treatment of light, the light cone and hyperbolic curvature in *Arithmoí*, Book 1 [Glo23], led us to the hyperbolic-plane view of null data on which this paper is built.
 
-# Use of AI {#p8.ai .unnumbered}
+# Use of AI {#sec.ai .unnumbered}
 
-Claude models by Anthropic (Opus and Sonnet) were used in November 2026, under the author's direction, for exploratory computation, derivations, code, checks, literature search and drafting.
+Claude Opus 5.5, Claude Sonnet 5.5 and Claude Fable 5.2 (Anthropic) were used in November and December 2026, under the author's direction, for exploratory computation, derivations, code, checks, literature search and drafting.
 
-# References {#p8.refs .unnumbered}
+# References {#sec.refs .unnumbered}
 
 An asterisk marks a source not read in full; statements about it rest on abstracts or the passages named (CFL23 Section 4.2 and Wie25 Sections 2.2 and 4 were read). Records were checked on the arXiv abstract page or the DOI page; "full text not consulted" marks a source whose text we did not read.
 
@@ -441,7 +441,9 @@ An asterisk marks a source not read in full; statements about it rest on abstrac
 [Wie24, Wie25] W. Wieland, *Quantum geometry of the null cone*, [arXiv:2401.17491](https://arxiv.org/abs/2401.17491); *Quantum geometry of the light cone: Fock representation and spectrum of radiated power*, [arXiv:2504.10802](https://arxiv.org/abs/2504.10802).*
 
 
-# Version history {#p8.history .unnumbered}
+# Version history {#sec.history .unnumbered}
+
+**Version 1.1.4 (5 December 2026).** One statement of version 1.1.3 is corrected: the abstract called the normalised affine length $\tau\rho_S$ the clock; in this paper the clock is $\tau$, as defined in Section 2, and the abstract now says so. No result or number changes. Also: internal labels in the source files were replaced by neutral ones, and the Use of AI statement now names both months and all tools.
 
 **Version 1.1.3 (2 December 2026).** Five statements of version 1.1.2 are corrected. (1) The introduction said that a generator whose conformal metric moves farther than $D_{\max}$ focuses before affine length $\tau\rho_S$; this does not follow, since Theorem 1 fixes the area ratio, and the sentence now states what Theorem 1 gives. (2) Section 6.3 said that the clock controls nothing beyond two quantities; this was not proved, and the sentence is narrowed. (3) Section 6.3 said that its family lies inside the second-order regime of the source; this was not shown, and the sentence is narrowed. (4) The introduction said that the ratio of (D.52b) to the sharp patch bound reaches its limit as the cap is removed; the limit, as Section 6.2 proves it, is as $A^*/A_P\to\infty$ at fixed $\varepsilon$. (5) The prior-work note called the large-clock law and the needle limit new; it now states what was searched and when, and the introduction says they are new relative to [Cha26]. No result changes. Also: the abstract now says that the constant is not attained, that its extremal is not admissible, and that the constant depends on the cap, and Section 5 proves the last point from Section 6.1. The remark that no operator analogue is known is updated to the one-mode result. The source's equation numbers are tied to its version 1. Section 5.2 of the source, called a finiteness proof in version 1.1.2, is now called a finiteness argument, since a later comment [Mog26] disputes it. A referee round on Section 6.2 and these changes led to wording fixes (notation, a consistent term for the relative error, the read status of the prior-work sources).
 
