@@ -2,7 +2,7 @@
 title: "Affine length bounds the conformal excursion on a null cone: a sharp focusing inequality"
 description: "A bundle of light rays that keeps expanding can twist the shape of its cross-sections only a bounded amount for a given affine length. We give the exact bound, prove that it is sharp, and describe the extremal profile, which no admissible generator attains."
 author: "Michaël Perreault"
-date: "2026-12-05"
+date: "2026-12-20"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -12,13 +12,15 @@ date_footer: "YYYY-MM-DD"
 header_title: "Affine length bounds the conformal excursion"
 ---
 
-*Corresponding author: Michaël Perreault, independent researcher, ORCID 0009-0003-0017-7658.*
+Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
-**Abstract.** A bundle of light rays that keeps expanding can twist the shape of its cross-sections only a bounded amount for a given affine length, and we give the exact bound. Precisely, on a vacuum null cone, let a generator stay expanding from $\varepsilon\rho_S$ to $\rho_S$ (the area density is $\rho^2$), within normalised affine length $\tau\rho_S$ (we call $\tau$ the clock). Then its conformal 2-metric, a curve in the hyperbolic plane, moves a hyperbolic distance less than an explicit $D_{\max}(\tau,\varepsilon)$, and this constant is sharp: it is a supremum that is not attained. It depends on the cap: for fixed $\tau>1$ it grows without bound as $\varepsilon\to0$. The affine length is $\rho_S\int e^{\Xi}dv$, where $\Xi$ (the clock exponent) is a quarter of the curve's energy, as in Chandrasekaran ([arXiv:2611.34924](https://arxiv.org/abs/2611.34924)), whose Appendix D has a non-sharp bound of the same kind. New here, all proved: the closed form of the sharp constant and its unique extremal profile (speed inversely proportional to the remaining affine length), which is not admissible since its clock exponent is infinite at the cut, the small-excess law, a whole-cut inequality between the mean affine length and the area-weighted mean excursion, a proof that the logarithmic growth of Chandrasekaran's patch bound is necessary, the extension to dimension $n+2$ (factor $(n/2)^{1/2}$) and to matter, and a gap, with an explicit family, in the one-loop check of its Appendix D.3, not in its finiteness argument, which a later comment disputes. Proved too, in Section 6.2, with $\Lambda=\ln(1/\varepsilon)$: the matching large-clock law with explicit two-sided bounds, valid from $\tau=e^3/\varepsilon$, $D_{\max}^2=4\Lambda(\ln\tau+\ln\ln\tau+1-\ln\Lambda)+O(\ln\ln\tau/\ln\tau)$, and its inverse, the needle limit, at fixed $\varepsilon$, $F_\varepsilon(d)=\frac{4\Lambda^2}{e\,d^2}e^{d^2/(4\Lambda)}\bigl(1+O(d^{-2})\bigr)$, so that, relative to the cap's shape, a cross-section reachable within clock $\tau$ is at most as thin as $\exp(-2\sqrt{\Lambda\ln\tau})$ to leading order in the exponent; and that the ratio of the bound (D.52b) to the sharp patch bound (Section 6.1: the sharp bound on the total squared excursion over a patch with a given clock budget) tends to $e(1-\varepsilon)/(\varepsilon\Lambda)$ as $A^*/A_P\to\infty$ ($A^*/A_P$ is the clock budget per unit patch area, up to the factor $1-\varepsilon$). Computed only, and labelled so in the text: the finite-range values of that ratio, about $9$, $54$ and $370$ at $\varepsilon=0.1$, $0.01$, $0.001$ (for $A^*/A_P$ between $10^3$ and $10^{12}$), against limits $10.6$, $58.4$, $393$. At $\varepsilon=10^{-3}$ the sharp bound improves the elementary Raychaudhuri bound (Section 5) by $27$ percent at $\tau=2$ and by a factor $4$ at $\tau=100$ (computed from the closed form). Version 1.1.4 corrects one statement of version 1.1.3; see the Version history.
+**Abstract.** On a vacuum null cone, let a generator stay expanding from $\varepsilon\rho_S$ to $\rho_S$ (area density $\rho^2$) within normalised affine length $\tau\rho_S$ (we call $\tau$ the clock). We prove that its conformal 2-metric, a curve in the hyperbolic plane $\mathbb H^2$, moves a hyperbolic distance less than an explicit sharp constant $D_{\max}(\tau,\varepsilon)$, which is a supremum not attained by any admissible generator and grows without bound as $\varepsilon\to 0$ at fixed $\tau>1$. Geometric input enters through the Raychaudhuri clock identity $\tau=\int_\varepsilon^1 e^{\Xi}dv$ inherited from the preprint of Chandrasekaran ([arXiv:2611.34924](https://arxiv.org/abs/2611.34924)), whose Appendix D states a non-sharp bound; once reduced, the core proof is a one-dimensional convex variational problem in the variable $G(\lambda)=e^{-t-X}$. We prove the closed form of $D_{\max}$ and its unique extremal profile (speed inversely proportional to remaining affine length, with $\Xi(1)=\infty$), the small-excess law, a sharp whole-cut Jensen inequality, the large-clock law $D_{\max}^2=4\Lambda(\ln\tau+\ln\ln\tau+1-\ln\Lambda)+O(\ln\ln\tau/\ln\tau)$ with explicit two-sided bounds valid from $\tau=e^3/\varepsilon$ ($\Lambda=\ln(1/\varepsilon)$), its inverse needle limit $F_\varepsilon(d)=\frac{4\Lambda^2}{e\,d^2}e^{d^2/(4\Lambda)}(1+O(d^{-2}))$, and a sharp patch bound against which the ratio of (D.52b) tends to $e(1-\varepsilon)/(\varepsilon\Lambda)$ as $A^*/A_P\to\infty$ (computed finite-range values about 9, 54 and 370 at $\varepsilon=0.1, 0.01, 0.001$ against limits 10.6, 58.4, 393; at $\varepsilon=10^{-3}$, $D_{\max}$ improves the elementary Raychaudhuri bound by 27 percent at $\tau=2$ and by a factor 4 at $\tau=100$). We also note a rescaling to dimension $n+2$ (factor $(n/2)^{1/2}$), a non-jointly-sharp extension to matter satisfying the null energy condition, and an explicit family showing that the clock alone does not control the shear term in a side remark of Appendix D.3 of [Cha26] not used in its finiteness argument. A Lean 4 development in `lean/` certifies the core pointwise and integrated inequality, while existence of $(\alpha,\beta)$, sharpness, and the geometric reduction rest on the written proof.
 
 **Keywords.** null cone; Raychaudhuri equation; focusing; hyperbolic plane; affine parameter; characteristic initial data.
 
 **MSC 2020.** 83C05, 83C30, 53C22, 49K15.
+
+*Version 1.2, 2026-12-20. DOI: https://doi.org/10.5281/zenodo.24572220. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -30,21 +32,19 @@ By Theorem 1, a generator that expands from $\varepsilon\rho_S$ to $\rho_S$ whil
 
 *New here:* (i) the exact best constant $D_{\max}(\tau,\varepsilon)$ in closed form, with its unique extremal and a proof that it is a supremum not attained (Theorem 1); (ii) the small-excess law (Proposition 2); (iii) the sharp whole-cut inequality with convex $F_\varepsilon$ (Theorem 3), which contains the classical area bound as its case $d=0$ and improves it whenever the excursion is nonzero; (iv) the large-clock law with explicit two-sided bounds from $\tau=e^3/\varepsilon$ and its second term (Proposition 5), and its inverse, the needle limit of $F_\varepsilon$ (Corollary 6); new relative to [Cha26], and Section 6.2 records what was searched for prior work. *Consequences (Section 6):* a sharp patch bound, for which the logarithmic growth of (D.52b) is proved necessary and the large-clock law $\Phi(\tau)\sim4\ln(1/\varepsilon)\ln\tau$, with $\Phi=D_{\max}^2$, is proved with its second term; the ratio of (D.52b) to the sharp patch bound tends to $e(1-\varepsilon)/(\varepsilon\ln(1/\varepsilon))$ as $A^*/A_P\to\infty$ (proved; $A^*/A_P$ is the clock budget per unit patch area, up to the factor $1-\varepsilon$, Section 6.1), and its finite-range values are computed; the needle limit, the clock needed for a given excursion as the shape becomes a needle, is proved; the observation that the clock alone cannot bound the shear energy used in D.3, a gap in a one-loop consistency check and not in the finiteness argument of Section 5.2 of [Cha26]; the extension to every dimension (factor $(n/2)^{1/2}$) and to matter satisfying the null energy condition. *Not new:* the clock identity, the use of convexity along geodesics, and the existence of some length-clock bound.
 
-Section 2 re-derives [Cha26, (3.26)] in classical terms. Section 3 proves Theorem 1, Section 4 the whole-cut theorem, Section 5 compares with other bounds, Section 6 gives the consequences, Section 7 the checks and related work.
-
 # Setup and the clock identity {#sec.setup}
 
 *Hypotheses, used throughout.* Vacuum; smooth characteristic data on a cone; every generator expanding from cap to cut, $\theta>0$ (the expansion, defined below; so the area can serve as parameter); the cap is defined generator by generator by $\rho=\varepsilon\rho_S(y)$ ($y$ labels the generator) as in [Cha26, (3.18)]; the affine parameter $u$ is normalised by $p_\varepsilon:=\partial_u\rho|_{\rm cap}=1$ (the clock of [Cha26, (3.27)] is $p_\varepsilon\Delta u$, which is invariant under rescaling of $u$ and equals $\Delta u$ in this normalisation); the reference area form $\epsilon_0$ has total $\int\epsilon_0=4\pi$. The cap is a regulator inherited from [Cha26]. 
 
-Fix a generator and an affine parameter $u$. Write $q_{AB}$ for the transverse metric and $\rho=(\det q)^{1/4}$ (relative to $\epsilon_0$), so that the area element is $\rho^2\epsilon_0$ and the area density is $\rho^2$; put $\bar q=q/\rho^2$, which has unit determinant, as in [Cha26, (3.17c)]. Since $q^{-1}q'=2(\rho'/\rho)\mathbb 1+\bar q^{-1}\bar q'$ with trace-free second term (prime is $d/du$), the expansion is $\theta=\tfrac12\operatorname{tr}(q^{-1}q')=2\rho'/\rho$, the shear is $\tfrac12\bar q^{-1}\bar q'$ (as a mixed tensor), $\sigma_{AB}\sigma^{AB}=\tfrac14\operatorname{tr}((\bar q^{-1}\bar q')^2)$, and the Raychaudhuri equation $\theta'=-\tfrac12\theta^2-\sigma_{AB}\sigma^{AB}$ reads $2\rho''/\rho-2\rho'^2/\rho^2=-2\rho'^2/\rho^2-\sigma_{AB}\sigma^{AB}$, that is
+Fix a generator and an affine parameter $u$. Write $q_{AB}$ for the transverse metric and $\rho=(\det q)^{1/4}$ (relative to $\epsilon_0$), so that the area element is $\rho^2\epsilon_0$ and the area density is $\rho^2$; put $\bar q=q/\rho^2$, which has unit determinant, as in [Cha26, (3.17c)]. Since $q^{-1}q'=2(\rho'/\rho)\mathbb 1+\bar q^{-1}\bar q'$ with trace-free second term (prime is $d/du$), the expansion is $\theta=\tfrac12\mathrm{tr}(q^{-1}q')=2\rho'/\rho$, the shear is $\tfrac12\bar q^{-1}\bar q'$ (as a mixed tensor), $\sigma_{AB}\sigma^{AB}=\tfrac14\mathrm{tr}((\bar q^{-1}\bar q')^2)$, and the Raychaudhuri equation $\theta'=-\tfrac12\theta^2-\sigma_{AB}\sigma^{AB}$ reads $2\rho''/\rho-2\rho'^2/\rho^2=-2\rho'^2/\rho^2-\sigma_{AB}\sigma^{AB}$, that is
 $$
 \rho''=-\tfrac12\,\sigma_{AB}\sigma^{AB}\,\rho .
 \tag{2.1}
 $$
 
-**The metric.** On unimodular positive symmetric matrices the form $g=\tfrac12\operatorname{tr}(\bar q^{-1}d\bar q\,\bar q^{-1}d\bar q)$ is the hyperbolic metric of curvature $-1$: for $\bar q=\operatorname{diag}(e^{z_1},e^{-z_1})$ it is $dz_1^2$, and on $ac-b^2=1$ it is $-dx_0^2+dx_1^2+dx_2^2$ with $x_0=(a+c)/2$, $x_1=(a-c)/2$, $x_2=b$ (compare [Cha26, (4.21b to c)]). The distance satisfies
+**The metric.** On unimodular positive symmetric matrices the form $g=\tfrac12\mathrm{tr}(\bar q^{-1}d\bar q\,\bar q^{-1}d\bar q)$ is the hyperbolic metric of curvature $-1$: for $\bar q=\mathrm{diag}(e^{z_1},e^{-z_1})$ it is $dz_1^2$, and on $ac-b^2=1$ it is $-dx_0^2+dx_1^2+dx_2^2$ with $x_0=(a+c)/2$, $x_1=(a-c)/2$, $x_2=b$ (compare [Cha26, (4.21b to c)]). The distance satisfies
 $$
-\cosh d(\bar q_0,\bar q_1)=\tfrac12\operatorname{tr}(\bar q_0^{-1}\bar q_1).
+\cosh d(\bar q_0,\bar q_1)=\tfrac12\mathrm{tr}(\bar q_0^{-1}\bar q_1).
 \tag{2.2}
 $$
 With $|\gamma_u|_g$ the speed, $\sigma_{AB}\sigma^{AB}=\tfrac12|\gamma_u|_g^2$ and (2.1) reads $\rho''=-\tfrac14|\gamma_u|_g^2\rho$.
@@ -142,7 +142,9 @@ It grows like $\tau^{1/2}$ and does not vanish as $\tau\to1-\varepsilon$.
 
 *Appendix D of [Cha26].* With $\int_\varepsilon^1e^{t\Xi}dv\le\tau^t(1-\varepsilon)^{1-t}$ (Hölder), $D=\sqrt2\ell$, and the factor $1-e^{-t\Xi_y(1)}$ bounded by $1$ (the only bound the clock gives, since it does not bound $\Xi(1)$), (D.52a) gives $\ell^2\le(4/\varepsilon)\min_{t\in(0,1]}\tau^t(1-\varepsilon)^{1-t}/t$. The factor $1/\varepsilon$ makes it weak here; it is designed for small patches.
 
-**Table 1** ($\varepsilon=10^{-3}$, exact closed form, 30 digits). Largest hyperbolic length compatible with clock $\tau$:
+At $\varepsilon=10^{-3}$ (exact closed form evaluated to 30 digits), the table below compares the largest hyperbolic length compatible with clock $\tau$ across the three bounds.
+
+: Comparison of the sharp bound $D_{\max}$, the elementary Raychaudhuri bound $L_{\mathrm{el}}$, their ratio $L_{\mathrm{el}}/D_{\max}$, and the Appendix D bound (D.52a) at $\varepsilon=10^{-3}$.
 
 | $\tau$ | $D_{\max}$ (sharp) | $L_{\rm el}$ | $L_{\rm el}/D_{\max}$  | (D.52a), bound on $\ell$, not $D$ |
 |---|---|---|---|---|
@@ -323,7 +325,7 @@ $$
 $$
 which tends to $1$ because $\beta\to0$ and $\alpha\to1$. That $a\Lambda/D_{\max}\to1$ uniformly on $[0,\Lambda-\delta]$ for every $\delta>0$, so that the whole saving sits in a layer of width of order $\beta$ at the cut, is computed only (`code/needle_limit.py`, part E, at $\varepsilon=10^{-3}$), not proved. The exact identity of the ratio above (to $10^{-40}$) is checked in part I.
 
-**Remark (physical reading; follows from Proposition 5).** The conformal 2-metric is unimodular, so moving a hyperbolic distance $d$ from the cap's cross-section changes its shape, relative to the cap's shape, by an ellipse of axis ratio $e^{-d}$ (when the cap cross-section is round, the new cross-section is itself an ellipse of axis ratio $e^{-d}$; for $\bar q=\operatorname{diag}(e^{z},e^{-z})$ the hyperbolic metric is $dz^2$). Proposition 5 gives $D_{\max}(\tau,\varepsilon)=2\sqrt{\Lambda\ln\tau}\,(1+o(1))$, so, relative to the cap's shape, a cross-section reachable within normalised affine length $\tau\rho_S$ is at most as thin as $\exp\bigl(-2\sqrt{\Lambda\ln\tau}\bigr)$ to leading order in the exponent (the excursion is below $D_{\max}$, so this bounds the thinning from one side only). By Corollary 6 each further factor of thinning costs a clock that grows like the exponential of a square, $\exp(d^2/(4\ln(1/\varepsilon)))$. The asymptotic regime begins when $\ln\tau$ is large against $\Lambda$ (in Corollary 6, $d\ge d_0$, and $d_0^2>\Psi(T_0)>4\Lambda(3+\Lambda)$).
+**Remark (physical reading; follows from Proposition 5).** The conformal 2-metric is unimodular, so moving a hyperbolic distance $d$ from the cap's cross-section changes its shape, relative to the cap's shape, by an ellipse of axis ratio $e^{-d}$ (when the cap cross-section is round, the new cross-section is itself an ellipse of axis ratio $e^{-d}$; for $\bar q=\mathrm{diag}(e^{z},e^{-z})$ the hyperbolic metric is $dz^2$). Proposition 5 gives $D_{\max}(\tau,\varepsilon)=2\sqrt{\Lambda\ln\tau}\,(1+o(1))$, so, relative to the cap's shape, a cross-section reachable within normalised affine length $\tau\rho_S$ is at most as thin as $\exp\bigl(-2\sqrt{\Lambda\ln\tau}\bigr)$ to leading order in the exponent (the excursion is below $D_{\max}$, so this bounds the thinning from one side only). By Corollary 6 each further factor of thinning costs a clock that grows like the exponential of a square, $\exp(d^2/(4\ln(1/\varepsilon)))$. The asymptotic regime begins when $\ln\tau$ is large against $\Lambda$ (in Corollary 6, $d\ge d_0$, and $d_0^2>\Psi(T_0)>4\Lambda(3+\Lambda)$).
 
 **Lemma 7 (the ratio limit; proved, with one computed check).** Let $\hat\Phi$ be the least concave majorant of $\Phi=D_{\max}(\cdot,\varepsilon)^2$ on $[1-\varepsilon,\infty)$ (Section 6.1). Then $\Psi(\ln\tau)<\hat\Phi(\tau)\le\Psi(\ln\tau)+C$ for $\tau\ge\tau_0$, with a constant $C=C(\varepsilon)$. Hence $\hat\Phi(\tau)/(4\Lambda\ln\tau)\to1$ as $\tau\to\infty$, and the ratio of the bound (D.52b) to the sharp patch bound of Proposition 4 (sharp where $\hat\Phi=\Phi$, and asymptotically sharp in ratio) satisfies
 $$
@@ -356,7 +358,7 @@ a shear energy with weight $s(1-s)$, which degenerates at the cut $s=1$ (proved)
 
 ## Higher dimensions {#sec.dim}
 
-In spacetime dimension $n+2$ let $r=(\det q)^{1/(2n)}$ (for $n=2$ this is $\rho$). With $\theta=n\,r'/r$ the Raychaudhuri equation $\theta'=-\theta^2/n-\sigma_{AB}\sigma^{AB}$ becomes $r''=-(\sigma_{AB}\sigma^{AB}/n)\,r$. On $SL(n,\mathbb R)/SO(n)$ with the metric $g=\tfrac12\operatorname{tr}(\bar q^{-1}d\bar q)^2$ one has $\sigma_{AB}\sigma^{AB}=\tfrac12|\gamma_u|_g^2$ exactly as for $n=2$, so $r''=-(|\gamma_u|_g^2/2n)\,r$ and the clock identity holds with $X'=a^2/(2n)$. The clock depends on the curve only through its speed $a$. With $a=(n/2)^{1/2}\tilde a$ the problem is the case $n=2$ in the variable $\tilde a$, so (proved)
+In spacetime dimension $n+2$ let $r=(\det q)^{1/(2n)}$ (for $n=2$ this is $\rho$). With $\theta=n\,r'/r$ the Raychaudhuri equation $\theta'=-\theta^2/n-\sigma_{AB}\sigma^{AB}$ becomes $r''=-(\sigma_{AB}\sigma^{AB}/n)\,r$. On $SL(n,\mathbb R)/SO(n)$ with the metric $g=\tfrac12\mathrm{tr}(\bar q^{-1}d\bar q)^2$ one has $\sigma_{AB}\sigma^{AB}=\tfrac12|\gamma_u|_g^2$ exactly as for $n=2$, so $r''=-(|\gamma_u|_g^2/2n)\,r$ and the clock identity holds with $X'=a^2/(2n)$. The clock depends on the curve only through its speed $a$. With $a=(n/2)^{1/2}\tilde a$ the problem is the case $n=2$ in the variable $\tilde a$, so (proved)
 $$
 \ell\ \le\ (n/2)^{1/2}\,D_{\max}(\tau,\varepsilon),\qquad \varepsilon=\text{ratio of }r\text{ at the cap and cut}.
 $$
@@ -380,6 +382,10 @@ Christodoulou [Chr08], Klainerman and Rodnianski [KR09] and An and Luk [AL14] us
 
 **Formal verification.** The core inequality of Theorem 1 (the pointwise bound, its integrated form $\ell(G)\le D_{\max}$ and its strict form for $G(0)>0$; in the Lean files `core_lemma`, `core_strong` and `core_strict`) is formally verified in Lean 4 with Mathlib, using only the standard axioms (`propext`, `Classical.choice`, `Quot.sound`). The files are in the directory `lean/` of the paper's code and data archive. The existence of $(\alpha,\beta)$ and the sharpness rest on the written proof; the reduction from the null cone to the one-dimensional problem and the numerics are not formalised. Files in `lean/wip/` are drafts, not built, and not part of the verified claim.
 
+# Concluding remarks {#sec.concluding}
+
+Geometric input enters this work through the Raychaudhuri reduction inherited from the preprint [Cha26]; once reduced, the core result is a one-dimensional optimal-control problem solved by the convex reparameterization $G(\lambda)=e^{-t-X}$ and explicit asymptotic analysis with two-sided remainders. The Appendix D.3 observation addresses a remark in [Cha26] that does not enter its finiteness argument, the extension to dimension $n+2$ is a rescaling of the two-dimensional speed, and the extension to matter under the null energy condition is not jointly sharp. Within `lean/`, Lean 4 and Mathlib certify the core pointwise and integrated inequality (`core_lemma`, `core_strong`, `core_strict`), while existence of the extremal parameters $(\alpha,\beta)$, sharpness, the null-cone reduction, and the large-clock asymptotics rest on the written proof.
+
 # Code and data {#sec.code .unnumbered}
 
 The code and data are archived at https://github.com/mik-tf/null-cone-affine-length (DOI: 10.5281/zenodo.24572220). `code/REPRODUCE.md` explains how to reproduce each result.
@@ -390,7 +396,7 @@ We are grateful to Jason Glowney, whose geometric treatment of light, the light 
 
 # Use of AI {#sec.ai .unnumbered}
 
-Claude Opus 5.5, Claude Sonnet 5.5 and Claude Fable 5.2 (Anthropic) were used in November and December 2026, under the author's direction, for exploratory computation, derivations, code, checks, literature search and drafting.
+Claude (Anthropic; models Claude Opus 5.5, Claude Sonnet 5.5 and Claude Fable 5.2) was used in November and December 2026, under the author's direction, for exploratory computation, derivations, code, checks, literature search and drafting.
 
 # References {#sec.refs .unnumbered}
 
@@ -402,11 +408,11 @@ An asterisk marks a source not read in full; statements about it rest on abstrac
 
 [BT87] V. B. Braginsky and K. S. Thorne, *Gravitational-wave bursts with memory and experimental prospects*, Nature 327 (1987) 123-125.*
 
-[CCM11] Y. Choquet-Bruhat, P. T. Chruściel and J. M. Martín-García, *The Cauchy problem on a characteristic cone for the Einstein equations in arbitrary dimensions*, Ann. Henri Poincaré 12 (2011) 419-482, [arXiv:1006.4467](https://arxiv.org/abs/1006.4467), [doi:10.1007/s00023-011-0076-5](https://doi.org/10.1007/s00023-011-0076-5) (full text not consulted).*
+[CCM11] Y. Choquet-Bruhat, P. T. Chruściel and J. M. Martín-García, *The Cauchy problem on a characteristic cone for the Einstein equations in arbitrary dimensions*, Ann. Henri Poincaré 12 (2011) 419-482, [arXiv:1006.4467](https://arxiv.org/abs/1006.4467), https://doi.org/10.1007/s00023-011-0076-5 (full text not consulted).*
 
 [CFL23] L. Ciambelli, L. Freidel and R. G. Leigh, *Null Raychaudhuri: canonical structure and the dressing time*, [arXiv:2309.03932](https://arxiv.org/abs/2309.03932).*
 
-[Cha26] V. Chandrasekaran, *An algebraic quantization of gravity from the null cone*, [arXiv:2611.34924v1](https://arxiv.org/abs/2611.34924v1) (v1, unrefereed; Sections 3 to 5 and Appendices C and D read; equation numbers are those of v1).
+[Cha26] V. Chandrasekaran, *An algebraic quantization of gravity from the null cone*, [arXiv:2611.34924v1](https://arxiv.org/abs/2611.34924v1) (preprint v1; Sections 3 to 5 and Appendices C and D read; equation numbers are those of v1).
 
 [Chr08] D. Christodoulou, *The formation of black holes in general relativity*, [arXiv:0805.3880](https://arxiv.org/abs/0805.3880).*
 
@@ -418,23 +424,23 @@ An asterisk marks a source not read in full; statements about it rest on abstrac
 
 [Har64] P. Hartman, *Ordinary Differential Equations*, Wiley, 1964; 2nd ed., Birkhäuser, 1982 (SIAM Classics reprint, 2002) (full text not consulted).*
 
-[Her20] Y. Herfray, *Asymptotic shear and the intrinsic conformal geometry of null-infinity*, J. Math. Phys. 61 (2020) 072502, [doi:10.1063/5.0003616](https://doi.org/10.1063/5.0003616) (title only; abstract not read).*
+[Her20] Y. Herfray, *Asymptotic shear and the intrinsic conformal geometry of null-infinity*, J. Math. Phys. 61 (2020) 072502, https://doi.org/10.1063/5.0003616 (title only; abstract not read).*
 
-[KLR14] S. Klainerman, J. Luk and I. Rodnianski, *A fully anisotropic mechanism for formation of trapped surfaces in vacuum*, Invent. Math. 198 (2014) 1-26, [arXiv:1302.5951](https://arxiv.org/abs/1302.5951), [doi:10.1007/s00222-013-0496-6](https://doi.org/10.1007/s00222-013-0496-6) (full text not consulted).*
+[KLR14] S. Klainerman, J. Luk and I. Rodnianski, *A fully anisotropic mechanism for formation of trapped surfaces in vacuum*, Invent. Math. 198 (2014) 1-26, [arXiv:1302.5951](https://arxiv.org/abs/1302.5951), https://doi.org/10.1007/s00222-013-0496-6 (full text not consulted).*
 
 [KR09] S. Klainerman and I. Rodnianski, *On the formation of trapped surfaces*, [arXiv:0912.5097](https://arxiv.org/abs/0912.5097).*
 
-[Luk12] J. Luk, *On the local existence for the characteristic initial value problem in general relativity*, Int. Math. Res. Not. IMRN 2012, 4625-4678, [arXiv:1107.0898](https://arxiv.org/abs/1107.0898), [doi:10.1093/imrn/rnr201](https://doi.org/10.1093/imrn/rnr201) (full text not consulted).*
+[Luk12] J. Luk, *On the local existence for the characteristic initial value problem in general relativity*, Int. Math. Res. Not. IMRN 2012, 4625-4678, [arXiv:1107.0898](https://arxiv.org/abs/1107.0898), https://doi.org/10.1093/imrn/rnr201 (full text not consulted).*
 
 [Mog26] C. J. Mogni, *Comment on "An algebraic quantization of gravity from the null cone"*, [arXiv:2611.40520](https://arxiv.org/abs/2611.40520) (v1, 30 Nov 2026; read in full text).
 
-[Per26b] M. Perreault, *A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering*, 2026 (preprint), [doi:10.5281/zenodo.24575468](https://doi.org/10.5281/zenodo.24575468).
+[Per26b] M. Perreault, *A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering*, 2026 (preprint), https://doi.org/10.5281/zenodo.24575468.
 
-[Pes18] A. Pesci, *Effective Null Raychaudhuri Equation*, Particles 1 (2018) 230-237, [doi:10.3390/particles1010017](https://doi.org/10.3390/particles1010017).*
+[Pes18] A. Pesci, *Effective Null Raychaudhuri Equation*, Particles 1 (2018) 230-237, https://doi.org/10.3390/particles1010017.*
 
 [Rei07, Rei12] M. P. Reisenberger, *The Poisson bracket on free null initial data for gravity*, [arXiv:0712.2541](https://arxiv.org/abs/0712.2541); *The symplectic 2-form for gravity in terms of free null initial data*, [arXiv:1211.3880](https://arxiv.org/abs/1211.3880).*
 
-[Rend90] A. D. Rendall, *Reduction of the characteristic initial value problem to the Cauchy problem and its applications to the Einstein equations*, Proc. R. Soc. Lond. A 427 (1990) 221-239, [doi:10.1098/rspa.1990.0009](https://doi.org/10.1098/rspa.1990.0009) (full text not consulted).*
+[Rend90] A. D. Rendall, *Reduction of the characteristic initial value problem to the Cauchy problem and its applications to the Einstein equations*, Proc. R. Soc. Lond. A 427 (1990) 221-239, https://doi.org/10.1098/rspa.1990.0009 (full text not consulted).*
 
 [Sachs62] R. K. Sachs, *On the characteristic initial value problem in gravitational theory*, J. Math. Phys. 3 (1962) 908-914.*
 
@@ -442,6 +448,8 @@ An asterisk marks a source not read in full; statements about it rest on abstrac
 
 
 # Version history {#sec.history .unnumbered}
+
+**Version 1.2 (20 December 2026).** Adds a Concluding remarks section and tightens the abstract to clarify the one-dimensional convex variational reduction, the ancillary status of the Appendix D.3 remark in [Cha26], the rescaling and non-jointly-sharp scope of the higher-dimensional and matter extensions, and the Lean 4 trust boundary. Adds the canonical Page-1 author ORCID line and italicized Version 1.2 / DOI and license line, removes introductory roadmap telegraphing, replaces `\operatorname` with `\mathrm` for MathJax compatibility, adds a Pandoc caption for Table 1, standardizes the Use of AI line, normalizes DOI links in References, and rebuilds the PDF. No theorem, constant or bound changes.
 
 **Version 1.1.4 (5 December 2026).** One statement of version 1.1.3 is corrected: the abstract called the normalised affine length $\tau\rho_S$ the clock; in this paper the clock is $\tau$, as defined in Section 2, and the abstract now says so. No result or number changes. Also: internal labels in the source files were replaced by neutral ones, and the Use of AI statement now names both months and all tools.
 
